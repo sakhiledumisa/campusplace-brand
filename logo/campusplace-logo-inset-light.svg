@@ -69,14 +69,14 @@
 </filter>
 <linearGradient id="paint0_linear_1321_6485" x1="24" y1="5.96047e-07" x2="26" y2="48" gradientUnits="userSpaceOnUse">
 <stop stop-color="#D8D8D8" stop-opacity="0"/>
-<stop offset="1" stop-color="#D8D8D8" stop-opacity="0.12"/>
+<stop offset="1" stop-color="#D8D8D8" stop-opacity="0.06"/>
 </linearGradient>
 <linearGradient id="paint1_linear_1321_6485" x1="27" y1="9" x2="27" y2="39" gradientUnits="userSpaceOnUse">
-<stop stop-color="#D8D8D8" stop-opacity="0.8"/>
-<stop offset="1" stop-color="#D8D8D8" stop-opacity="0.5"/>
+<stop stop-color="#D8D8D8" stop-opacity="1"/>
+<stop offset="1" stop-color="#D8D8D8" stop-opacity="0.9"/>
 </linearGradient>
 <linearGradient id="paint2_linear_1321_6485" x1="27" y1="0" x2="27" y2="48" gradientUnits="userSpaceOnUse">
-<stop stop-color="#D8D8D8" stop-opacity="0.12"/>
+<stop stop-color="#D8D8D8" stop-opacity="0.06"/>
 <stop offset="1" stop-color="#D8D8D8" stop-opacity="0"/>
 </linearGradient>
 <clipPath id="clip0_1321_6485">

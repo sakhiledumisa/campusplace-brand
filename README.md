@@ -57,7 +57,7 @@ Monochrome black / white.
 
 - **Black (Primary):** #0A0A0A (RGB 10, 10, 10). Light-mode marks, icon & OG backgrounds
 - **Off-White:** #D8D8D8 (RGB 216, 216, 216). Dark-mode marks, glyph on dark backgrounds, BIMI background
-- **Inset dark surface:** #262626 (lockup) / #22262F (mark)
+- **Inset dark surface:** #171717
 
 ### Typography
 

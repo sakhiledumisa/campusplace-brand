@@ -7,7 +7,7 @@
 | `campusplace-mark-solid-light.svg` | 40×48 | `#0A0A0A` solid mark |
 | `campusplace-mark-solid-dark.svg` | 40×48 | `#D8D8D8` solid mark |
 | `campusplace-mark-inset-light.svg` | 48×48 | `#0A0A0A` inset mark |
-| `campusplace-mark-inset-dark.svg` | 48×48 | `#22262F` inset mark |
+| `campusplace-mark-inset-dark.svg` | 48×48 | `#171717` inset mark |
 | `campusplace-logo-solid-{light,dark}.svg` | 221×48 | Solid mark + wordmark |
 | `campusplace-logo-inset-{light,dark}.svg` | 234×54 | Inset mark + wordmark |
 
