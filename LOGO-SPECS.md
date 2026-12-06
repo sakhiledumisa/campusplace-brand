@@ -5,7 +5,7 @@
 | File | viewBox | Notes |
 |---|---|---|
 | `campusplace-mark-solid-light.svg` | 40×48 | `#0A0A0A` solid mark |
-| `campusplace-mark-solid-dark.svg` | 40×48 | `#FFFFFF` solid mark |
+| `campusplace-mark-solid-dark.svg` | 40×48 | `#D8D8D8` solid mark |
 | `campusplace-mark-inset-light.svg` | 48×48 | `#0A0A0A` inset mark |
 | `campusplace-mark-inset-dark.svg` | 48×48 | `#22262F` inset mark |
 | `campusplace-logo-solid-{light,dark}.svg` | 221×48 | Solid mark + wordmark |
@@ -44,7 +44,7 @@
 
 ## Brand Color
 - **Black:** #0A0A0A
-- **White:** #FFFFFF
+- **Off-White:** #D8D8D8
 
 ## Typography
 - **Wordmark:** Outfit Bold (700), lockup only

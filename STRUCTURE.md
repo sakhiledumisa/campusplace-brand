@@ -49,7 +49,7 @@ campusplace-{mark|logo}-{solid|inset}-{light|dark}[-{size}].svg
 
 ## Brand Color
 
-Monochrome: **#0A0A0A** (black) and **#FFFFFF** (white).
+Monochrome: **#0A0A0A** (black) and **#D8D8D8** (off-white).
 
 ## Typography
 

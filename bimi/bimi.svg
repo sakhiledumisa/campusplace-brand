@@ -2,6 +2,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" width="512" height="512" viewBox="0 0 512 512">
   <title>Campus Place</title>
   <desc>Campus Place brand mark</desc>
-  <rect width="512" height="512" fill="#FFFFFF"/>
+  <rect width="512" height="512" fill="#D8D8D8"/>
   <path fill="#0A0A0A" d="M148.677 190.141H276.503L126 340.646L171.354 386L321.859 235.497V363.323H386V158.071C386 140.359 371.641 126 353.929 126H148.677V190.141Z"/>
 </svg>
