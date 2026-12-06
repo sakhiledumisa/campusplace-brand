@@ -4,80 +4,59 @@ Official CampusPlace brand assets organized for easy access.
 
 ## Directory Structure
 
-### `/logo/` - Brand Logos & Icons
-All logo files in various formats and sizes for web, mobile, and PWA usage.
+### `/new/` - Designer Source (read-only)
+Original exports of the new black/white brand. **Do not edit**; everything in `/logo/` is derived from here.
 
-**Main Logos:**
-- `logo-512.svg` - Primary logo (SVG, scalable)
-- `logo-512.png` - Primary logo (PNG, 512×512px)
-- `logo-192.png` - Primary logo (PNG, 192×192px)
-- `logo-512-no-bg.svg` - Primary logo without background (SVG, scalable)
-- `logo-512-no-bg.png` - Primary logo without background (PNG, 512×512px)
-- `logo-192-no-bg.svg` - Primary logo without background (SVG, scalable)
-- `logo-192-no-bg.png` - Primary logo without background (PNG, 192×192px)
+### `/logo/` - Source Marks & Lockups
+Copies of the source SVGs from `/new/`.
 
-**Favicons:**
-- `favicon.ico` - Multi-resolution ICO (16, 32, 48px)
-- `favicon-16x16.png` - 16×16px PNG
-- `favicon-32x32.png` - 32×32px PNG
+- `campusplace-mark-solid-light.svg` / `campusplace-mark-solid-dark.svg` - Solid mark
+- `campusplace-mark-inset-light.svg` / `campusplace-mark-inset-dark.svg` - Inset (bezel) mark
+- `campusplace-logo-solid-light.svg` / `campusplace-logo-solid-dark.svg` - Horizontal lockup, solid mark
+- `campusplace-logo-inset-light.svg` / `campusplace-logo-inset-dark.svg` - Horizontal lockup, inset mark
 
-**Mobile/App Icons:**
-- `apple-touch-icon.png` - 180×180px (iOS Safari)
-- `android-chrome-192x192.png` - 192×192px (Android, PWA)
-- `android-chrome-512x512.png` - 512×512px (Android, PWA)
+### `/logo/svg-masters/` - Raster-Ready SVG Masters
+Normalized masters: integer `width`/`height` matching the `viewBox`, no `<text>`/`<image>`, IDs unique per file.
+
+**Transparent-corner brand marks** (rounded square fills 100% of the viewBox):
+- `campusplace-mark-solid-{light|dark}-{32|64}.svg` - Single compound path (glyph knocked out of squircle)
+- `campusplace-mark-inset-{light|dark}-{512|1024}.svg` - Inset mark with filters/gradients
+
+**Full-bleed opaque icons** (no transparent corners; OS applies its own mask):
+- `apple-touch-icon-180.svg` - Inset-light mark in 144×144 safe zone at (18, 18)
+- `icon-1024.svg` - Expo / App Store icon, inset-light mark in 820×820 safe zone at (102, 102)
+
+**Android adaptive & PWA maskable:**
+- `adaptive-icon-1024.svg` - Transparent; white glyph only in 676×676 box at (174, 174). Pair with `#0A0A0A` background
+- `icon-maskable-512.svg` - `#0A0A0A` full-bleed; white glyph in 410×410 safe zone at (51, 51)
+
+**Social:**
+- `og-image-1200x630.svg` - `#0A0A0A` background, inset-dark lockup centered (≥120px padding)
 
 ### `/bimi/` - Email Authentication
-BIMI-compliant logo for email authentication (Brand Indicators for Message Identification).
-
 - `bimi.svg` - SVG Tiny PS format, 512×512px, <32KB
-
-### `/og/` - Social Media
-Reserved for Open Graph images, Twitter cards, and social media assets.
-
-*Currently empty*
 
 ---
 
 ## Naming Convention
 
-Files use descriptive names with size indicators:
 ```
-{name}-{size}.{ext}
+campusplace-{mark|logo}-{solid|inset}-{light|dark}[-{size}].svg
+{platform-icon}-{size}.svg
 ```
-
-Examples:
-- `logo-512.svg` - Logo at 512px
-- `favicon-32x32.png` - Favicon at 32×32px
-- `android-chrome-192x192.png` - Android icon at 192×192px
 
 ---
 
 ## Brand Color
 
-**Primary:** Orange (#FF5722)
+Monochrome: **#0A0A0A** (black) and **#FFFFFF** (white).
+
+## Typography
+
+- **Wordmark:** Outfit Bold (700), outlined to paths, lockup only
+- **Headings:** Space Grotesk
+- **Body & UI:** Fira Sans
 
 ---
 
-## Usage Guidelines
-
-1. **Website favicon:** Use `favicon.ico` or `favicon-16x16.png`
-2. **Primary branding:** Use `logo-512.svg` (scalable) or `logo-512.png`
-3. **Mobile icons:** Use `apple-touch-icon.png` for iOS, `android-chrome-512x512.png` for Android
-4. **PWA manifest:** Include both android-chrome sizes (192 & 512)
-5. **Email authentication:** Use `bimi/bimi.svg` for BIMI setup
-
----
-
-## File Inventory
-
-**Total files: 14 logo files + 1 BIMI**
-
-✅ Complete coverage for:
-- Web favicons
-- Mobile/PWA apps
-- Primary branding
-- Email authentication
-
----
-
-**Last Updated:** October 29, 2026
+**Last Updated:** December 06, 2026

@@ -8,7 +8,8 @@ Official brand assets repository for CampusPlace. Includes logos, icons, and BIM
 
 ```
 campusplace-brand/
-├── logo/              → Brand logos and icons (14 files)
+├── logo/              → Source marks & lockups (8 SVGs)
+│   └── svg-masters/   → Normalized, raster-ready SVG masters (13 files)
 ├── bimi/              → Email authentication (1 file)
 ├── og/                → Open Graph images (reserved)
 ├── index.html         → Interactive brand assets gallery
@@ -18,10 +19,9 @@ campusplace-brand/
 
 ## 🎨 What's Included
 
-### Brand Logos (14 files)
-- **Primary Logos:** SVG and PNG formats (512px, 192px), including no-background variants
-- **Favicons:** ICO and PNG formats (32×32, 16×16)
-- **Mobile Icons:** Apple Touch Icon, Android Chrome icons
+### Brand Logos
+- **Source marks & lockups (`logo/`):** solid and inset marks + horizontal lockups, light and dark
+- **SVG masters (`logo/svg-masters/`):** 32/64 solid marks, 512/1024 inset marks, full-bleed app & touch icons, Android adaptive foreground, PWA maskable icon, 1200×630 OG image
 
 ### BIMI Logo (1 file)
 - **Email Authentication:** SVG Tiny PS compliant logo for BIMI
@@ -38,29 +38,34 @@ Visit the [live gallery](https://static.campusplace.org/) to:
 ### Direct URLs
 All assets are publicly accessible via GitHub Pages:
 ```
-https://static.campusplace.org/logo/logo-512.svg
-https://static.campusplace.org/logo/favicon.ico
+https://static.campusplace.org/logo/campusplace-logo-solid-light.svg
+https://static.campusplace.org/logo/svg-masters/campusplace-mark-solid-dark-32.svg
 https://static.campusplace.org/bimi/bimi.svg
 ```
 
 ## 🎯 Brand Guidelines
 
 ### Brand Colors
-- **Lime Green (Primary):** #a0ec06
-  - **RGB:** 160, 236, 6
-  - **Usage:** Logo symbol, primary branding elements
-- **Dark Olive (Background):** #273302
-  - **RGB:** 39, 51, 2
-  - **Usage:** Logo backgrounds, supporting elements
+Monochrome black / white.
+- **Black (Primary):** #0A0A0A (RGB 10, 10, 10). Light-mode marks, icon & OG backgrounds
+- **White:** #FFFFFF (RGB 255, 255, 255). Dark-mode marks, glyph on dark backgrounds
+- **Inset dark surface:** #262626 (lockup) / #22262F (mark)
 
 ### Typography
-- **Headings:** Space Grotesk
-- **Body Text:** DM Sans
+- **Brand wordmark:** Outfit Bold (700), reserved for the Campus Place lockup, always outlined to paths in SVG
+- **Headings (h1–h6, display & card titles):** Space Grotesk
+- **Body & UI (paragraphs, posts, buttons, inputs, metadata):** Fira Sans
+
+Tokens: `--font-heading` / `--font-display` → `"Space Grotesk", sans-serif`; `--font-sans` / `--font-body` → `"Fira Sans", sans-serif`; `--font-brand` → `"Outfit", sans-serif`.
 
 ### Logo Usage
-- **Web favicon:** Use `favicon.ico` or `favicon-16x16.png`
-- **Primary branding:** Use `logo-512.svg` (scalable) or `logo-512.png`
-- **Mobile apps:** Use `apple-touch-icon.png` for iOS, `android-chrome-512x512.png` for Android
+- **Web favicon:** `svg-masters/campusplace-mark-solid-{light|dark}-32.svg`
+- **Primary branding:** `logo/campusplace-logo-{solid|inset}-{light|dark}.svg`
+- **iOS:** `svg-masters/apple-touch-icon-180.svg` (export to PNG)
+- **Expo / App Store:** `svg-masters/icon-1024.svg`
+- **Android adaptive:** `svg-masters/adaptive-icon-1024.svg` on `#0A0A0A` background
+- **PWA maskable:** `svg-masters/icon-maskable-512.svg`
+- **Social preview:** `svg-masters/og-image-1200x630.svg` (export to PNG)
 - **Email authentication:** Use `bimi/bimi.svg` for BIMI setup
 
 ## 📄 Documentation
@@ -92,9 +97,9 @@ https://static.campusplace.org/bimi/bimi.svg
 {name}-{size}.{ext}
 ```
 Examples:
-- `logo-512.svg`
-- `favicon-32x32.png`
-- `android-chrome-192x192.png`
+- `campusplace-mark-solid-light-32.svg`
+- `icon-maskable-512.svg`
+- `og-image-1200x630.svg`
 
 ## 📝 Notes
 
@@ -109,4 +114,4 @@ Examples:
 
 These brand assets are proprietary to CampusPlace and may not be used without permission.
 
-**Last Updated:** November 02, 2026
+**Last Updated:** December 06, 2026

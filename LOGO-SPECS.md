@@ -1,75 +1,52 @@
 # CampusPlace Logo Specifications
 
-Current brand logo files in the repository.
+## Source Files (`logo/`)
 
----
+| File | viewBox | Notes |
+|---|---|---|
+| `campusplace-mark-solid-light.svg` | 40×48 | `#0A0A0A` solid mark |
+| `campusplace-mark-solid-dark.svg` | 40×48 | `#FFFFFF` solid mark |
+| `campusplace-mark-inset-light.svg` | 48×48 | `#0A0A0A` inset mark |
+| `campusplace-mark-inset-dark.svg` | 48×48 | `#22262F` inset mark |
+| `campusplace-logo-solid-{light,dark}.svg` | 221×48 | Solid mark + wordmark |
+| `campusplace-logo-inset-{light,dark}.svg` | 234×54 | Inset mark + wordmark |
 
-## Current Logo Files ✅
+## SVG Masters (`logo/svg-masters/`)
 
-### Primary Logos
-- **logo-512.svg** - Primary logo (SVG, scalable)
-- **logo-512.png** - Primary logo (PNG, 512×512px)
-- **logo-192.png** - Primary logo (PNG, 192×192px)
-- **logo-512-no-bg.svg** - Primary logo without background (SVG, scalable)
-- **logo-512-no-bg.png** - Primary logo without background (PNG, 512×512px)
-- **logo-192-no-bg.svg** - Primary logo without background (SVG, scalable)
-- **logo-192-no-bg.png** - Primary logo without background (PNG, 192×192px)
+| File | Size | Background | Safe zone |
+|---|---|---|---|
+| `campusplace-mark-solid-light-32.svg` | 32×32 | Transparent corners | Full viewBox |
+| `campusplace-mark-solid-light-64.svg` | 64×64 | Transparent corners | Full viewBox |
+| `campusplace-mark-solid-dark-32.svg` | 32×32 | Transparent corners | Full viewBox |
+| `campusplace-mark-solid-dark-64.svg` | 64×64 | Transparent corners | Full viewBox |
+| `campusplace-mark-inset-light-512.svg` | 512×512 | Transparent corners | Full viewBox |
+| `campusplace-mark-inset-light-1024.svg` | 1024×1024 | Transparent corners | Full viewBox |
+| `campusplace-mark-inset-dark-512.svg` | 512×512 | Transparent corners | Full viewBox |
+| `campusplace-mark-inset-dark-1024.svg` | 1024×1024 | Transparent corners | Full viewBox |
+| `apple-touch-icon-180.svg` | 180×180 | Full-bleed `#0A0A0A` | 144×144 @ (18, 18) |
+| `icon-1024.svg` | 1024×1024 | Full-bleed `#0A0A0A` | 820×820 @ (102, 102) |
+| `adaptive-icon-1024.svg` | 1024×1024 | Transparent (pair with `#0A0A0A`) | 676×676 @ (174, 174) |
+| `icon-maskable-512.svg` | 512×512 | Full-bleed `#0A0A0A` | 410×410 @ (51, 51) |
+| `og-image-1200x630.svg` | 1200×630 | Full-bleed `#0A0A0A` | ≥120px padding |
 
-### Favicons
-- **favicon.ico** - Multi-resolution ICO (16, 32, 48px)
-- **favicon-16x16.png** - 16×16px PNG
-- **favicon-32x32.png** - 32×32px PNG
+### Rules
+- Explicit integer `width`/`height` equal to the `viewBox`
+- No `<text>` or `<image>` elements; the wordmark is outlined **Outfit Bold** paths
+- `<defs>` IDs are unique per file (prefixed `cp-<file>-…`)
 
-### Mobile/PWA Icons
-- **apple-touch-icon.png** - 180×180px (iOS Safari)
-- **android-chrome-192x192.png** - 192×192px (Android, PWA)
-- **android-chrome-512x512.png** - 512×512px (Android, PWA)
-
-### Email Authentication
-- **../bimi/bimi.svg** - BIMI-compliant SVG for email
-
-**Total: 15 files (14 logos + 1 BIMI)**
-
----
-
-## What You Have Covered ✅
-
-Your current files provide complete coverage for:
-- ✅ Website favicons (all sizes)
-- ✅ PWA/mobile apps (iOS + Android)
-- ✅ Primary branding (SVG + PNG)
-- ✅ Email authentication (BIMI)
-
----
-
-## Optional Additions
-
-Only add these if you have specific needs:
-
-### For Dark Backgrounds
-- **logo-white.svg** - White version of logo
-- **logo-white.png** - White version (PNG)
-
-### Social Media Previews
-- **og-image.png** - Open Graph image (1200×630px)
-- **social-profile.png** - Square profile picture (1024×1024px)
-
----
+## Raster Exports (to generate from masters)
+- `favicon.ico` (16/32/48) ← `campusplace-mark-solid-*-32.svg`
+- `apple-touch-icon.png` (180) ← `apple-touch-icon-180.svg`
+- `icon.png` (1024, Expo) ← `icon-1024.svg`
+- `adaptive-icon.png` (1024, Expo) ← `adaptive-icon-1024.svg`
+- `icon-maskable-512.png` ← `icon-maskable-512.svg`
+- `og-image.png` (1200×630) ← `og-image-1200x630.svg`
 
 ## Brand Color
+- **Black:** #0A0A0A
+- **White:** #FFFFFF
 
-**Primary Orange:**
-- HEX: #FF5722
-- RGB: 255, 87, 34
-
-**Supporting:**
-- White: #FFFFFF
-- Black: #000000
-
----
-
-## Conclusion
-
-✅ **Your 15 files are complete and sufficient** for standard web, mobile, and email usage.
-
-Only expand if you need dark mode variants or enhanced social sharing.
+## Typography
+- **Wordmark:** Outfit Bold (700), lockup only
+- **Headings:** Space Grotesk
+- **Body & UI:** Fira Sans
