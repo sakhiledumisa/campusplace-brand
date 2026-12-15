@@ -11,8 +11,10 @@ Official brand assets repository for CampusPlace. Includes logos, icons, and BIM
 ```
 campusplace-brand/
 ├── logo/              → Source marks & lockups
+│   └── svg-masters/   → Normalized, raster-ready SVG masters (13 files)
 ├── bimi/              → Email authentication
 ├── index.html         → Interactive brand assets gallery
+├── STRUCTURE.md       → Detailed structure documentation
 └── LOGO-SPECS.md      → Logo specifications
 ```
 
