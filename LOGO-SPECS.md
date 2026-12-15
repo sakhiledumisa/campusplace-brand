@@ -1,11 +1,13 @@
 # CampusPlace Logo Specifications
 
+**Last synced:** December 2026 from `campusplace-web` mock branch `public/brand/`.
+
 ## Source Files (`logo/`)
 
 | File | viewBox | Notes |
 |---|---|---|
 | `campusplace-mark-solid-light.svg` | 40×48 | `#0A0A0A` solid mark |
-| `campusplace-mark-solid-dark.svg` | 40×48 | `#D8D8D8` solid mark |
+| `campusplace-mark-solid-dark.svg` | 40×48 | `#F5F5F5` solid mark |
 | `campusplace-mark-inset-light.svg` | 48×48 | `#0A0A0A` inset mark |
 | `campusplace-mark-inset-dark.svg` | 48×48 | `#171717` inset mark |
 | `campusplace-logo-solid-{light,dark}.svg` | 221×48 | Solid mark + wordmark |
@@ -29,24 +31,15 @@
 | `icon-maskable-512.svg` | 512×512 | Full-bleed `#0A0A0A` | 410×410 @ (51, 51) |
 | `og-image-1200x630.svg` | 1200×630 | Full-bleed `#0A0A0A` | ≥120px padding |
 
-### Rules
-- Explicit integer `width`/`height` equal to the `viewBox`
-- No `<text>` or `<image>` elements; the wordmark is outlined **Outfit Bold** paths
-- `<defs>` IDs are unique per file (prefixed `cp-<file>-…`)
-
-## Raster Exports (to generate from masters)
-- `favicon.ico` (16/32/48) ← `campusplace-mark-solid-*-32.svg`
-- `apple-touch-icon.png` (180) ← `apple-touch-icon-180.svg`
-- `icon.png` (1024, Expo) ← `icon-1024.svg`
-- `adaptive-icon.png` (1024, Expo) ← `adaptive-icon-1024.svg`
-- `icon-maskable-512.png` ← `icon-maskable-512.svg`
-- `og-image.png` (1200×630) ← `og-image-1200x630.svg`
-
 ## Brand Color
 - **Black:** #0A0A0A
-- **Off-White:** #D8D8D8
+- **Off-White:** #D8D8D8 / #F5F5F5 (current dark mark uses #F5F5F5)
 
 ## Typography
 - **Wordmark:** Outfit Bold (700), lockup only
 - **Headings:** Space Grotesk
 - **Body & UI:** Fira Sans
+
+## Platform notes (Dec 2026)
+- Campus Charts is **not shipping**.
+- Local Businesses authenticate via Gmail Google Sign-In only (synthetic emails retired).
